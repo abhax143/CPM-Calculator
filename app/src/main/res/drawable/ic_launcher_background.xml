@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="108"
+                android:endY="108"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#222222" />
+                <item android:offset="0.5" android:color="#141414" />
+                <item android:offset="1.0" android:color="#0B0B0B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Accent subtle red visual grid lines to align with YouTube -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M18,18 H90 V90 H18 Z"
+        android:strokeWidth="1"
+        android:strokeColor="#1AFF0000" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36,18 V90 M54,18 V90 M72,18 V90 M18,36 H90 M18,54 H90 M18,72 H90"
+        android:strokeWidth="0.5"
+        android:strokeColor="#0DFFFFFF" />
+</vector>

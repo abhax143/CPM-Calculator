@@ -1,0 +1,6 @@
+{
+  "name": "Creator CPM",
+  "description": "Calculate accurate YouTube earnings using niche and region CPM rates rather than simple view counts. Focuses on RPM and monetization splits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
